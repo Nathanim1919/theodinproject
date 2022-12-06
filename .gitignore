@@ -36,7 +36,6 @@
 .DS_Store
 
 # Ignore env files.
-.env*
 
 # Ignore test coverage reports.
 /coverage/
@@ -53,3 +52,4 @@ yarn-debug.log*
 
 # Vim Swap File
 .swp
+config.bat
